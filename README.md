@@ -28,7 +28,7 @@ An AI-powered mental wellness chatbot built with Streamlit, providing emotional 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/MindfulCompanion.git
+git clone https://github.com/CaptainTyborg/MindfulCompanion.git
 cd MindfulCompanion
 
 # Create virtual environment
